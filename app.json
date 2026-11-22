@@ -1,0 +1,38 @@
+{
+  "id": "shlink",
+  "recipe": "shlink-v1",
+  "version": "5.1.9.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-shlink#readme",
+  "official": "https://shlink.io/",
+  "platforms": [
+    "x86_64",
+    "aarch64"
+  ],
+  "category": [
+    "Utilities"
+  ],
+  "languages": {
+    "en-us": {
+      "name": "Shlink",
+      "auth": "Shlink contributors",
+      "descript": "Create short URLs on your NAS and manage them with the Shlink API or a compatible client.",
+      "important": "Configure your short-link domain before sharing links. Generate a private API key in the container. The HTTP API uses port 18793.",
+      "release_note": "Initial TOS package for Shlink 5.1.9."
+    },
+    "zh-cn": {
+      "name": "Shlink",
+      "auth": "Shlink contributors",
+      "descript": "在 NAS 上创建短链接，使用 Shlink API 或兼容客户端管理链接。",
+      "important": "分享前配置短链域名。在容器内生成私密 API 密钥。HTTP API 使用 18793 端口。",
+      "release_note": "首次发布 Shlink 5.1.9 的 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "Shlink",
+      "auth": "Shlink contributors",
+      "descript": "在 NAS 上建立短連結，使用 Shlink API 或相容客戶端管理連結。",
+      "important": "分享前請設定短連結網域。在容器內產生私密的 API 金鑰。HTTP API 使用連接埠 18793。",
+      "release_note": "首次發佈 Shlink 5.1.9 的 TOS 安裝套件。"
+    }
+  }
+}
