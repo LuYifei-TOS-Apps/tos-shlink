@@ -13,3 +13,5 @@ Shlink 提供创建短链接、跳转和访问统计的 HTTP 服务。此安装�
 SQLite 数据、API 密钥及短链接记录保存在挂载到 `/etc/shlink/data` 的 Docker 数据卷中。停止 Shlink 后备份该卷。保持同一数据卷时，容器重建会保留已创建的短链接。
 
 [上游项目与文档](https://shlink.io/) · [API 参考](https://api-spec.shlink.io/) · [TOS 安装包](https://github.com/LuYifei-TOS-Apps/tos-shlink/releases)
+
+[隐私政策 / Privacy policy](PRIVACY.md)
